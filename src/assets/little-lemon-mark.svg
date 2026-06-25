@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title">
+  <title id="title">Little Lemon mark</title>
+  <rect width="160" height="160" rx="28" fill="#495e57"/>
+  <path d="M47 92c-18-18-15-46 5-62 26-7 55 5 69 28 14 24 10 55-10 73-24 6-49-2-64-39z" fill="#f4ce14"/>
+  <path d="M53 88c-12-17-7-38 9-47 21-3 42 8 51 27 8 19 3 41-12 52-19 1-36-8-48-32z" fill="#fff4a5"/>
+  <path d="M48 92c24-20 48-34 73-42" stroke="#495e57" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="62" cy="102" r="5" fill="#ee9972"/>
+  <circle cx="82" cy="115" r="5" fill="#ee9972"/>
+  <circle cx="102" cy="100" r="5" fill="#ee9972"/>
+</svg>
